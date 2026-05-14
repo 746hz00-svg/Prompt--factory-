@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Factory - 100+ Amazing AI Photo Prompts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="minecraft-bg"></div>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="title">🎨 PROMPT FACTORY</h1>
+            <p class="subtitle">Transform Your Photos into Aesthetic & Cinematic Masterpieces</p>
+            <div class="credits">✨ Prompt Factory Free Source | SEIBORLANG ft BIBERLY coded ✨</div>
+        </div>
+    </header>
+
+    <!-- Navigation & Search -->
+    <nav class="nav-container">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Search prompts..." class="search-input">
+            <span class="search-icon">🔎</span>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="aesthetic">Aesthetic</button>
+            <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+            <button class="filter-btn" data-filter="digital">Digital Trendy</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="landscape">Landscape</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- How to Use Guide -->
+        <section class="how-to-section">
+            <h2>📋 How to Use These Prompts (Step-by-Step)</h2>
+            <div class="steps-container">
+                <div class="step step-1">
+                    <div class="step-number">1️⃣</div>
+                    <h3>Choose a Prompt</h3>
+                    <p>Browse through our 100+ curated prompts below. Filter by category to find your style.</p>
+                </div>
+                <div class="step step-2">
+                    <div class="step-number">2️⃣</div>
+                    <h3>Copy the Prompt</h3>
+                    <p>Click the "Copy" button on any prompt card. It's automatically copied to your clipboard.</p>
+                </div>
+                <div class="step step-3">
+                    <div class="step-number">3️⃣</div>
+                    <h3>Use in AI Generator</h3>
+                    <p>Paste the prompt into your favorite AI tool (Midjourney, DALL-E, Stable Diffusion, etc.)</p>
+                </div>
+                <div class="step step-4">
+                    <div class="step-number">4️⃣</div>
+                    <h3>Generate & Enjoy</h3>
+                    <p>Generate your image and get amazing aesthetic or cinematic results instantly!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prompts Grid -->
+        <section class="prompts-section">
+            <h2>✨ 100+ Amazing Prompts</h2>
+            <div class="prompts-grid" id="promptsGrid">
+                <!-- Prompts will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🎨 Prompt Factory v1.0 | Free Source for Everyone</p>
+        <p>Credits: <strong>SEIBORLANG ft BIBERLY</strong> | Design: 3D Minecraft Style</p>
+        <p>Use these prompts with: Midjourney | DALL-E 3 | Stable Diffusion | Adobe Firefly & More</p>
+    </footer>
+
+    <script src="prompts.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
